@@ -5,3 +5,4 @@ downstream tasks. In this project, a pre-trained BERT Base (uncased) model is fi
 the IMDB movie review dataset to classify reviews as positive or negative. This approach
 demonstrates how transformer-based models can achieve high accuracy with relatively small
 task-specific datasets.
+For a detailed explanation of the project approach,refer to the project report.
